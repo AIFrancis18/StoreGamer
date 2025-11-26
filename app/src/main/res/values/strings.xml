@@ -1,6 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Xano Store Kotlin</string>
-    <string name="product_image">Product Image</string>
+    <string name="app_name">StoreGamer</string>
+    <string name="title_products">Productos</string>
+    <string name="title_users">Usuarios</string>
+    <string name="title_cart">Carrito</string>
+    <string name="title_orders">Órdenes</string>
+    <string name="title_profile">Perfil</string>
+    <string name="edit_user">Editar Usuario</string>
+
+    <!-- Cadenas de texto que faltaban -->
     <string name="vista_previa_de_imagen_seleccionada">Vista previa de imagen seleccionada</string>
+    <string name="product_image">Imagen del producto</string>
+    <string name="title_add_product">Añadir</string>
+    <string name="title_create_user">Crear Usuario</string>
 </resources>

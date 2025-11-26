@@ -1,14 +1,15 @@
 plugins {
-    alias(libs.plugins.android.application) // Plugin de aplicación Android (AGP)
-    alias(libs.plugins.kotlin.android) // Plugin de Kotlin para Android
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    id("kotlin-parcelize") // Declaración directa del plugin
 }
 
 android { // Bloque principal de configuración Android
-    namespace = "com.miapp.xanostorekotlin" // Paquete base para R y BuildConfig
+    namespace = "com.storegamer" // Paquete base para R y BuildConfig
     compileSdk = 36 // API level de compilación (Android 15)
 
     defaultConfig { // Configuración por defecto del módulo app
-        applicationId = "com.miapp.xanostorekotlin" // ID único del paquete de la app
+        applicationId = "com.storegamer.app" // ID único del paquete de la app
         minSdk = 24 // Mínimo nivel de API soportado
         targetSdk = 36 // Nivel de API objetivo
         versionCode = 1 // Código de versión para Play Store
@@ -16,8 +17,8 @@ android { // Bloque principal de configuración Android
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner" // Runner para tests instrumentados
         // Configuración de endpoints Xano (reemplaza los valores por los tuyos)
-        buildConfigField("String", "XANO_STORE_BASE", "\"https://x8ki-letl-twmt.n7.xano.io/api:3Xncgo9I/\"") // Base URL Store (Xano)
-        buildConfigField("String", "XANO_AUTH_BASE", "\"https://x8ki-letl-twmt.n7.xano.io/api:PDQSRKQT/\"") // Base URL Auth (Xano)
+        buildConfigField("String", "XANO_STORE_BASE", "\"https://x8ki-letl-twmt.n7.xano.io/api:n051Pwur/\"") // Base URL Store (Xano)
+        buildConfigField("String", "XANO_AUTH_BASE", "\"https://x8ki-letl-twmt.n7.xano.io/api:mIR3Q9P2/\"") // Base URL Auth (Xano)
         buildConfigField("int", "XANO_TOKEN_TTL_SEC", "86400") // TTL de token simulado
     }
 

@@ -7,13 +7,13 @@
         android:allowBackup="true"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.XanoStoreKotlin">
+        android:theme="@style/Theme.StoreGamer">
         <activity
-            android:name=".ui.ProductDetailActivity"
+            android:name="com.storegamer.ui.ProductDetailActivity"
             android:exported="false" />
         <!-- Activity principal: Login -->
         <activity
-            android:name=".ui.MainActivity"
+            android:name="com.storegamer.ui.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -22,7 +22,10 @@
             </intent-filter>
         </activity> <!-- Activity secundaria: Home con Bottom Navigation -->
         <activity
-            android:name=".ui.HomeActivity"
+            android:name="com.storegamer.ui.HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.storegamer.ui.RegisterActivity"
             android:exported="false" />
     </application>
 

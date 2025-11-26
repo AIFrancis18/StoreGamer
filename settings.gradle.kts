@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "XanoStoreKotlin"
+rootProject.name = "StoreGamer"
 include(":app")

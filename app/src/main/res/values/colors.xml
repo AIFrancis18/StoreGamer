@@ -1,16 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Colores Material3 personalizados para el tema -->
-    <color name="md_theme_primary">#6750A4</color>
-    <color name="md_theme_onPrimary">#FFFFFF</color>
-    <color name="md_theme_background">#FFFBFE</color>
-    <color name="md_theme_onBackground">#1C1B1F</color>
+    <!-- Gamer Theme Palette -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
 
-    <!-- Colores por defecto que algunas plantillas esperan -->
-    <color name="purple_200">#BB86FC</color>
-    <color name="purple_500">#6200EE</color>
-    <color name="purple_700">#3700B3</color>
-    <color name="teal_200">#03DAC5</color>
-    <color name="black">#000000</color>
-    <color name="white">#FFFFFF</color>
+    <!-- Backgrounds -->
+    <color name="gamer_background">#121212</color>
+    <color name="gamer_surface">#1E1E1E</color>
+
+    <!-- Accents -->
+    <color name="gamer_red">#Ff4757</color>
+    <color name="gamer_blue">#3742fa</color>
+    <color name="gamer_yellow">#FFEB3B</color> <!-- New accent for ratings -->
+
+    <!-- Text -->
+    <color name="gamer_text_primary">#FFFFFF</color>
+    <color name="gamer_text_secondary">#B3FFFFFF</color>
+
+    <!-- Mappings for old colors to fix build errors -->
+    <color name="canvas_bg">@color/gamer_background</color>
+    <color name="text_title">@color/gamer_text_primary</color>
+    <color name="text_body">@color/gamer_text_secondary</color>
+    <color name="accent_pink_start">@color/gamer_red</color>
+    <color name="accent_pink_end">@color/gamer_red</color>
+    <color name="purple_light_bg">@color/gamer_blue</color>
+    <color name="stroke_soft">@color/gamer_surface</color>
+    <color name="rating_star">@color/gamer_yellow</color> <!-- Mapping for the missing color -->
+
+    <!-- Original default colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
 </resources>
